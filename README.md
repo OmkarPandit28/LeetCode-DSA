@@ -33,4 +33,8 @@ My daily DSA practice and LeetCode solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->
