@@ -7,6 +7,7 @@ My daily DSA practice and LeetCode solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0058-length-of-last-word](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0058-length-of-last-word/) | Easy |
+| [0125-valid-palindrome](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -35,6 +36,7 @@ My daily DSA practice and LeetCode solutions in Java
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Database
 | Problem Name | Difficulty |
