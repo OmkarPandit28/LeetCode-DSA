@@ -23,6 +23,7 @@ My daily DSA practice and LeetCode solutions in Java
 | [0001-two-sum](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0001-two-sum/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0217-contains-duplicate](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0217-contains-duplicate/) | Easy |
+| [0704-binary-search](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0704-binary-search/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -46,4 +47,8 @@ My daily DSA practice and LeetCode solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0704-binary-search](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
