@@ -21,6 +21,7 @@ My daily DSA practice and LeetCode solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0001-two-sum/) | Easy |
+| [0035-search-insert-position](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0217-contains-duplicate](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0704-binary-search](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0704-binary-search/) | Easy |
@@ -50,5 +51,6 @@ My daily DSA practice and LeetCode solutions in Java
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0704-binary-search](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
