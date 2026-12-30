@@ -17,6 +17,7 @@ My daily DSA practice and LeetCode solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0206-reverse-linked-list/) | Easy |
+| [0509-fibonacci-number](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,9 +49,18 @@ My daily DSA practice and LeetCode solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0509-fibonacci-number](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0704-binary-search](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0704-binary-search/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
