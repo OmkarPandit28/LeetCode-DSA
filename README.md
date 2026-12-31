@@ -24,6 +24,7 @@ My daily DSA practice and LeetCode solutions in Java
 | ------- | ------- |
 | [0001-two-sum](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0001-two-sum/) | Easy |
 | [0035-search-insert-position](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0035-search-insert-position/) | Easy |
+| [0075-sort-colors](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0217-contains-duplicate](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0704-binary-search](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0704-binary-search/) | Easy |
@@ -36,10 +37,12 @@ My daily DSA practice and LeetCode solutions in Java
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0217-contains-duplicate](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0217-contains-duplicate/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0125-valid-palindrome](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0344-reverse-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -65,4 +68,12 @@ My daily DSA practice and LeetCode solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0509-fibonacci-number/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
