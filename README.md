@@ -23,6 +23,7 @@ My daily DSA practice and LeetCode solutions in Java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0001-two-sum/) | Easy |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0035-search-insert-position](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0075-sort-colors](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0088-merge-sorted-array/) | Easy |
@@ -44,6 +45,7 @@ My daily DSA practice and LeetCode solutions in Java
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/OmkarPandit28/LeetCode-DSA/tree/main/0125-valid-palindrome/) | Easy |
